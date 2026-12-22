@@ -1,14 +1,44 @@
 {
-  "generated_at": "2026-12-19T17:27:21+00:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-22T19:48:29+00:00",
+  "today": "2026-12-22",
   "regions": [
     "Bay Area",
     "Southern California",
     "Pacific Northwest",
     "Other"
   ],
-  "count": 5,
+  "count": 8,
   "ceremonies": [
+    {
+      "id": "2151596009",
+      "date": "2026-12-31",
+      "label": "Heart Ceremony with Jae Sevelius",
+      "ceremony_type": "Heart Ceremony",
+      "facilitator": "Jae Sevelius",
+      "region": "Bay Area",
+      "title": "Heart Ceremony",
+      "checkout_url": "https://www.sacredgarden.life/offers/LqCbzohc",
+      "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/4b8f250-428a-cbba-ca1-4d8ec7f1243_856d152-366-77c-556-35dbb5b1b6f_99fac6bc-eed3-47c1-8398-63884dde5446.png",
+      "price": "$300.00 USD",
+      "price_in_cents": 30000,
+      "free": false,
+      "sold_out": false
+    },
+    {
+      "id": "2151596037",
+      "date": "2027-01-01",
+      "label": "Sacred Revelry Closing Circle - Greenwood Ceremony with Jae Sevelius",
+      "ceremony_type": "Sacred Revelry Closing Circle - Greenwood Ceremony",
+      "facilitator": "Jae Sevelius",
+      "region": "Other",
+      "title": "Sacred Revelry Closing Circle - Greenwood Ceremony",
+      "checkout_url": "https://www.sacredgarden.life/offers/K48zaEgX",
+      "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/a1a44a-6f0c-f60c-7006-e0e4b487cbc7_SGC-logo-rectangle.jpeg",
+      "price": "$50.00 USD",
+      "price_in_cents": 5000,
+      "free": false,
+      "sold_out": false
+    },
     {
       "id": "2151469105",
       "date": "2027-01-24",
@@ -66,6 +96,21 @@
       "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/4433d21-305-b1f7-7a8-5a126cc7e88_redwoods-w-logo-watermark.png",
       "price": "$200.00 USD",
       "price_in_cents": 20000,
+      "free": false,
+      "sold_out": false
+    },
+    {
+      "id": "2151596051",
+      "date": "2027-03-14",
+      "label": "Roundhouse Ceremony with Bob Otis/Janet Weber",
+      "ceremony_type": "Roundhouse Ceremony",
+      "facilitator": "Bob Otis/Janet Weber",
+      "region": "Bay Area",
+      "title": "Roundhouse Ceremony -- FULL",
+      "checkout_url": "https://www.sacredgarden.life/offers/kLFBsurN",
+      "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/e8f003-06f2-af7b-3108-5d7b22be1f5_Roundhouse_image.jpg",
+      "price": "$350.00 USD",
+      "price_in_cents": 35000,
       "free": false,
       "sold_out": false
     },
