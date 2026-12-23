@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:48:29+00:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T19:27:00+00:00",
+  "today": "2026-12-23",
   "regions": [
     "Bay Area",
     "Southern California",
@@ -79,8 +79,8 @@
       "title": "Heart Ceremony",
       "checkout_url": "https://www.sacredgarden.life/offers/LmoT76pj",
       "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/4b8f250-428a-cbba-ca1-4d8ec7f1243_856d152-366-77c-556-35dbb5b1b6f_99fac6bc-eed3-47c1-8398-63884dde5446.png",
-      "price": "$300.00 USD",
-      "price_in_cents": 30000,
+      "price": "$1.00 USD",
+      "price_in_cents": 100,
       "free": false,
       "sold_out": false
     },
