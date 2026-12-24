@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T19:27:00+00:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T19:23:14+00:00",
+  "today": "2026-12-24",
   "regions": [
     "Bay Area",
     "Southern California",
     "Pacific Northwest",
     "Other"
   ],
-  "count": 8,
+  "count": 9,
   "ceremonies": [
     {
       "id": "2151596009",
@@ -36,6 +36,21 @@
       "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/a1a44a-6f0c-f60c-7006-e0e4b487cbc7_SGC-logo-rectangle.jpeg",
       "price": "$50.00 USD",
       "price_in_cents": 5000,
+      "free": false,
+      "sold_out": false
+    },
+    {
+      "id": "2151600235",
+      "date": "2027-01-09",
+      "label": "Redwood Ceremony with David Samas",
+      "ceremony_type": "Redwood Ceremony",
+      "facilitator": "David Samas",
+      "region": "Bay Area",
+      "title": "Redwood Ceremony",
+      "checkout_url": "https://www.sacredgarden.life/offers/3JkR5DHm",
+      "image_url": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production//site/2147572708/images/4433d21-305-b1f7-7a8-5a126cc7e88_redwoods-w-logo-watermark.png",
+      "price": "$100.00 USD",
+      "price_in_cents": 10000,
       "free": false,
       "sold_out": false
     },
